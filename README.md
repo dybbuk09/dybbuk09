@@ -2,7 +2,7 @@
 <h3 align="center">Tech Lead | Backend Engineer</h3>
 
 <p align="center">
-Backend engineer with 8 years of experience building scalable, reliable, and secure systems.<br>
+Backend engineer with over 8 years of experience building scalable, reliable, and secure systems.<br>
 I focus on solving problems with the right architecture rather than being tied to a specific language or stack.<br>
 Interested in distributed systems, backend performance, and application security.
 </p>
